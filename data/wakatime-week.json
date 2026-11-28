@@ -1,58 +1,11 @@
 {
-  "start": "2026-11-15",
-  "end": "2026-11-21",
-  "fetched_at": "2026-11-21 17:05:15 CST",
+  "start": "2026-11-22",
+  "end": "2026-11-28",
+  "fetched_at": "2026-11-28 13:47:53 CST",
   "rows": [
     {
       "range": {
-        "date": "2026-11-15"
-      },
-      "grand_total": {
-        "total_seconds": 4.7,
-        "ai_additions": 0,
-        "ai_deletions": 0,
-        "human_additions": 0,
-        "human_deletions": 0,
-        "ai_input_tokens": 0,
-        "ai_cached_input_tokens": 0,
-        "ai_output_tokens": 0,
-        "ai_prompt_events_total": 1,
-        "ai_model_total_cost": 0.0
-      },
-      "categories": [
-        {
-          "name": "AI Coding",
-          "total_seconds": 4.7
-        },
-        {
-          "name": "Coding",
-          "total_seconds": 0.0
-        }
-      ],
-      "languages": [
-        {
-          "name": "Other",
-          "total_seconds": 4.7
-        },
-        {
-          "name": "YAML",
-          "total_seconds": 0.0
-        }
-      ],
-      "editors": [
-        {
-          "name": "Codex CLI",
-          "total_seconds": 4.7
-        },
-        {
-          "name": "Cursor",
-          "total_seconds": 0.0
-        }
-      ]
-    },
-    {
-      "range": {
-        "date": "2026-11-16"
+        "date": "2026-11-22"
       },
       "grand_total": {
         "total_seconds": 0.0,
@@ -72,7 +25,7 @@
     },
     {
       "range": {
-        "date": "2026-11-17"
+        "date": "2026-11-23"
       },
       "grand_total": {
         "total_seconds": 0.0,
@@ -92,7 +45,7 @@
     },
     {
       "range": {
-        "date": "2026-11-18"
+        "date": "2026-11-24"
       },
       "grand_total": {
         "total_seconds": 0.0,
@@ -112,7 +65,7 @@
     },
     {
       "range": {
-        "date": "2026-11-19"
+        "date": "2026-11-25"
       },
       "grand_total": {
         "total_seconds": 0.0,
@@ -132,7 +85,7 @@
     },
     {
       "range": {
-        "date": "2026-11-20"
+        "date": "2026-11-26"
       },
       "grand_total": {
         "total_seconds": 0.0,
@@ -152,7 +105,27 @@
     },
     {
       "range": {
-        "date": "2026-11-21"
+        "date": "2026-11-27"
+      },
+      "grand_total": {
+        "total_seconds": 0.0,
+        "ai_additions": 0,
+        "ai_deletions": 0,
+        "human_additions": 0,
+        "human_deletions": 0,
+        "ai_input_tokens": 0,
+        "ai_cached_input_tokens": 0,
+        "ai_output_tokens": 0,
+        "ai_prompt_events_total": 0,
+        "ai_model_total_cost": 0
+      },
+      "categories": [],
+      "languages": [],
+      "editors": []
+    },
+    {
+      "range": {
+        "date": "2026-11-28"
       },
       "grand_total": {
         "total_seconds": 0.0,
