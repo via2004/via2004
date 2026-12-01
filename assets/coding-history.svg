@@ -11,28 +11,30 @@
 <text x="42" y="187.00" fill="#727d88" text-anchor="end" font-size="11">50</text>
 <line x1="64" y1="92.00" x2="970" y2="92.00" stroke="#252c34" stroke-width="0.7"/>
 <text x="42" y="96.00" fill="#727d88" text-anchor="end" font-size="11">100</text>
-<path d="M 101.62,274 V 237.93 Q 101.62,234.93 104.62,234.93 H 136.62 Q 139.62,234.93 139.62,237.93 V 274 Z" fill="#82909e"><title>2026-04：21.5 小时</title></path>
-<text x="120.62" y="224.93" fill="#8b97a3" text-anchor="middle" font-size="12">21.5</text>
-<text x="120.62" y="301" fill="#8b97a3" text-anchor="middle" font-size="12">4月</text>
-<path d="M 214.88,274 V 227.68 Q 214.88,224.68 217.88,224.68 H 249.88 Q 252.88,224.68 252.88,227.68 V 274 Z" fill="#82909e"><title>2026-05：27.1 小时</title></path>
-<text x="233.88" y="214.68" fill="#8b97a3" text-anchor="middle" font-size="12">27.1</text>
-<text x="233.88" y="301" fill="#8b97a3" text-anchor="middle" font-size="12">5月</text>
-<path d="M 328.12,274 V 245.54 Q 328.12,242.54 331.12,242.54 H 363.12 Q 366.12,242.54 366.12,245.54 V 274 Z" fill="#82909e"><title>2026-06：17.3 小时</title></path>
-<text x="347.12" y="232.54" fill="#8b97a3" text-anchor="middle" font-size="12">17.3</text>
-<text x="347.12" y="301" fill="#8b97a3" text-anchor="middle" font-size="12">6月</text>
-<path d="M 441.38,274 V 221.61 Q 441.38,218.61 444.38,218.61 H 476.38 Q 479.38,218.61 479.38,221.61 V 274 Z" fill="#82909e"><title>2026-07：30.4 小时</title></path>
-<text x="460.38" y="208.61" fill="#8b97a3" text-anchor="middle" font-size="12">30.4</text>
-<text x="460.38" y="301" fill="#8b97a3" text-anchor="middle" font-size="12">7月</text>
-<path d="M 554.62,274 V 186.32 Q 554.62,183.32 557.62,183.32 H 589.62 Q 592.62,183.32 592.62,186.32 V 274 Z" fill="#82909e"><title>2026-08：49.8 小时</title></path>
-<text x="573.62" y="173.32" fill="#8b97a3" text-anchor="middle" font-size="12">49.8</text>
-<text x="573.62" y="301" fill="#8b97a3" text-anchor="middle" font-size="12">8月</text>
-<path d="M 667.88,274 V 194.93 Q 667.88,191.93 670.88,191.93 H 702.88 Q 705.88,191.93 705.88,194.93 V 274 Z" fill="#82909e"><title>2026-09：45.1 小时</title></path>
-<text x="686.88" y="181.93" fill="#8b97a3" text-anchor="middle" font-size="12">45.1</text>
-<text x="686.88" y="301" fill="#8b97a3" text-anchor="middle" font-size="12">9月</text>
-<path d="M 781.12,274 V 163.64 Q 781.12,160.64 784.12,160.64 H 816.12 Q 819.12,160.64 819.12,163.64 V 274 Z" fill="#82909e"><title>2026-10：62.3 小时</title></path>
-<text x="800.12" y="150.64" fill="#8b97a3" text-anchor="middle" font-size="12">62.3</text>
-<text x="800.12" y="301" fill="#8b97a3" text-anchor="middle" font-size="12">10月</text>
-<path d="M 894.38,274 V 230.19 Q 894.38,227.19 897.38,227.19 H 929.38 Q 932.38,227.19 932.38,230.19 V 274 Z" fill="#d5dde5"><title>2026-11：25.7 小时</title></path>
-<text x="913.38" y="217.19" fill="#d5dde5" text-anchor="middle" font-size="12">25.7</text>
-<text x="913.38" y="301" fill="#d5dde5" text-anchor="middle" font-size="12">11月</text>
+<path d="M 97.22,274 V 237.93 Q 97.22,234.93 100.22,234.93 H 128.45 Q 131.45,234.93 131.45,237.93 V 274 Z" fill="#82909e"><title>2026-04：21.5 小时</title></path>
+<text x="114.33" y="224.93" fill="#8b97a3" text-anchor="middle" font-size="12">21.5</text>
+<text x="114.33" y="301" fill="#8b97a3" text-anchor="middle" font-size="12">4月</text>
+<path d="M 197.89,274 V 227.68 Q 197.89,224.68 200.89,224.68 H 229.11 Q 232.11,224.68 232.11,227.68 V 274 Z" fill="#82909e"><title>2026-05：27.1 小时</title></path>
+<text x="215.00" y="214.68" fill="#8b97a3" text-anchor="middle" font-size="12">27.1</text>
+<text x="215.00" y="301" fill="#8b97a3" text-anchor="middle" font-size="12">5月</text>
+<path d="M 298.55,274 V 245.54 Q 298.55,242.54 301.55,242.54 H 329.78 Q 332.78,242.54 332.78,245.54 V 274 Z" fill="#82909e"><title>2026-06：17.3 小时</title></path>
+<text x="315.67" y="232.54" fill="#8b97a3" text-anchor="middle" font-size="12">17.3</text>
+<text x="315.67" y="301" fill="#8b97a3" text-anchor="middle" font-size="12">6月</text>
+<path d="M 399.22,274 V 221.61 Q 399.22,218.61 402.22,218.61 H 430.45 Q 433.45,218.61 433.45,221.61 V 274 Z" fill="#82909e"><title>2026-07：30.4 小时</title></path>
+<text x="416.33" y="208.61" fill="#8b97a3" text-anchor="middle" font-size="12">30.4</text>
+<text x="416.33" y="301" fill="#8b97a3" text-anchor="middle" font-size="12">7月</text>
+<path d="M 499.89,274 V 186.32 Q 499.89,183.32 502.89,183.32 H 531.11 Q 534.11,183.32 534.11,186.32 V 274 Z" fill="#82909e"><title>2026-08：49.8 小时</title></path>
+<text x="517.00" y="173.32" fill="#8b97a3" text-anchor="middle" font-size="12">49.8</text>
+<text x="517.00" y="301" fill="#8b97a3" text-anchor="middle" font-size="12">8月</text>
+<path d="M 600.55,274 V 194.93 Q 600.55,191.93 603.55,191.93 H 631.78 Q 634.78,191.93 634.78,194.93 V 274 Z" fill="#82909e"><title>2026-09：45.1 小时</title></path>
+<text x="617.67" y="181.93" fill="#8b97a3" text-anchor="middle" font-size="12">45.1</text>
+<text x="617.67" y="301" fill="#8b97a3" text-anchor="middle" font-size="12">9月</text>
+<path d="M 701.22,274 V 163.64 Q 701.22,160.64 704.22,160.64 H 732.45 Q 735.45,160.64 735.45,163.64 V 274 Z" fill="#82909e"><title>2026-10：62.3 小时</title></path>
+<text x="718.33" y="150.64" fill="#8b97a3" text-anchor="middle" font-size="12">62.3</text>
+<text x="718.33" y="301" fill="#8b97a3" text-anchor="middle" font-size="12">10月</text>
+<path d="M 801.89,274 V 230.19 Q 801.89,227.19 804.89,227.19 H 833.11 Q 836.11,227.19 836.11,230.19 V 274 Z" fill="#82909e"><title>2026-11：25.7 小时</title></path>
+<text x="819.00" y="217.19" fill="#8b97a3" text-anchor="middle" font-size="12">25.7</text>
+<text x="819.00" y="301" fill="#8b97a3" text-anchor="middle" font-size="12">11月</text>
+<text x="919.67" y="264.00" fill="#d5dde5" text-anchor="middle" font-size="12">0.0</text>
+<text x="919.67" y="301" fill="#d5dde5" text-anchor="middle" font-size="12">12月</text>
 </g></svg>
