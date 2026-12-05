@@ -1,88 +1,8 @@
 {
-  "start": "2026-11-25",
-  "end": "2026-12-01",
-  "fetched_at": "2026-12-01 23:43:36 CST",
+  "start": "2026-11-29",
+  "end": "2026-12-05",
+  "fetched_at": "2026-12-05 11:19:26 CST",
   "rows": [
-    {
-      "range": {
-        "date": "2026-11-25"
-      },
-      "grand_total": {
-        "total_seconds": 0.0,
-        "ai_additions": 0,
-        "ai_deletions": 0,
-        "human_additions": 0,
-        "human_deletions": 0,
-        "ai_input_tokens": 0,
-        "ai_cached_input_tokens": 0,
-        "ai_output_tokens": 0,
-        "ai_prompt_events_total": 0,
-        "ai_model_total_cost": 0
-      },
-      "categories": [],
-      "languages": [],
-      "editors": []
-    },
-    {
-      "range": {
-        "date": "2026-11-26"
-      },
-      "grand_total": {
-        "total_seconds": 0.0,
-        "ai_additions": 0,
-        "ai_deletions": 0,
-        "human_additions": 0,
-        "human_deletions": 0,
-        "ai_input_tokens": 0,
-        "ai_cached_input_tokens": 0,
-        "ai_output_tokens": 0,
-        "ai_prompt_events_total": 0,
-        "ai_model_total_cost": 0
-      },
-      "categories": [],
-      "languages": [],
-      "editors": []
-    },
-    {
-      "range": {
-        "date": "2026-11-27"
-      },
-      "grand_total": {
-        "total_seconds": 0.0,
-        "ai_additions": 0,
-        "ai_deletions": 0,
-        "human_additions": 0,
-        "human_deletions": 0,
-        "ai_input_tokens": 0,
-        "ai_cached_input_tokens": 0,
-        "ai_output_tokens": 0,
-        "ai_prompt_events_total": 0,
-        "ai_model_total_cost": 0
-      },
-      "categories": [],
-      "languages": [],
-      "editors": []
-    },
-    {
-      "range": {
-        "date": "2026-11-28"
-      },
-      "grand_total": {
-        "total_seconds": 0.0,
-        "ai_additions": 0,
-        "ai_deletions": 0,
-        "human_additions": 0,
-        "human_deletions": 0,
-        "ai_input_tokens": 0,
-        "ai_cached_input_tokens": 0,
-        "ai_output_tokens": 0,
-        "ai_prompt_events_total": 0,
-        "ai_model_total_cost": 0
-      },
-      "categories": [],
-      "languages": [],
-      "editors": []
-    },
     {
       "range": {
         "date": "2026-11-29"
@@ -126,6 +46,86 @@
     {
       "range": {
         "date": "2026-12-01"
+      },
+      "grand_total": {
+        "total_seconds": 0.0,
+        "ai_additions": 0,
+        "ai_deletions": 0,
+        "human_additions": 0,
+        "human_deletions": 0,
+        "ai_input_tokens": 0,
+        "ai_cached_input_tokens": 0,
+        "ai_output_tokens": 0,
+        "ai_prompt_events_total": 0,
+        "ai_model_total_cost": 0
+      },
+      "categories": [],
+      "languages": [],
+      "editors": []
+    },
+    {
+      "range": {
+        "date": "2026-12-02"
+      },
+      "grand_total": {
+        "total_seconds": 0.0,
+        "ai_additions": 0,
+        "ai_deletions": 0,
+        "human_additions": 0,
+        "human_deletions": 0,
+        "ai_input_tokens": 0,
+        "ai_cached_input_tokens": 0,
+        "ai_output_tokens": 0,
+        "ai_prompt_events_total": 0,
+        "ai_model_total_cost": 0
+      },
+      "categories": [],
+      "languages": [],
+      "editors": []
+    },
+    {
+      "range": {
+        "date": "2026-12-03"
+      },
+      "grand_total": {
+        "total_seconds": 0.0,
+        "ai_additions": 0,
+        "ai_deletions": 0,
+        "human_additions": 0,
+        "human_deletions": 0,
+        "ai_input_tokens": 0,
+        "ai_cached_input_tokens": 0,
+        "ai_output_tokens": 0,
+        "ai_prompt_events_total": 0,
+        "ai_model_total_cost": 0
+      },
+      "categories": [],
+      "languages": [],
+      "editors": []
+    },
+    {
+      "range": {
+        "date": "2026-12-04"
+      },
+      "grand_total": {
+        "total_seconds": 0.0,
+        "ai_additions": 0,
+        "ai_deletions": 0,
+        "human_additions": 0,
+        "human_deletions": 0,
+        "ai_input_tokens": 0,
+        "ai_cached_input_tokens": 0,
+        "ai_output_tokens": 0,
+        "ai_prompt_events_total": 0,
+        "ai_model_total_cost": 0
+      },
+      "categories": [],
+      "languages": [],
+      "editors": []
+    },
+    {
+      "range": {
+        "date": "2026-12-05"
       },
       "grand_total": {
         "total_seconds": 0.0,
