@@ -1,28 +1,8 @@
 {
-  "start": "2026-11-29",
-  "end": "2026-12-05",
-  "fetched_at": "2026-12-05 11:19:26 CST",
+  "start": "2026-11-30",
+  "end": "2026-12-06",
+  "fetched_at": "2026-12-06 11:38:58 CST",
   "rows": [
-    {
-      "range": {
-        "date": "2026-11-29"
-      },
-      "grand_total": {
-        "total_seconds": 0.0,
-        "ai_additions": 0,
-        "ai_deletions": 0,
-        "human_additions": 0,
-        "human_deletions": 0,
-        "ai_input_tokens": 0,
-        "ai_cached_input_tokens": 0,
-        "ai_output_tokens": 0,
-        "ai_prompt_events_total": 0,
-        "ai_model_total_cost": 0
-      },
-      "categories": [],
-      "languages": [],
-      "editors": []
-    },
     {
       "range": {
         "date": "2026-11-30"
@@ -126,6 +106,26 @@
     {
       "range": {
         "date": "2026-12-05"
+      },
+      "grand_total": {
+        "total_seconds": 0.0,
+        "ai_additions": 0,
+        "ai_deletions": 0,
+        "human_additions": 0,
+        "human_deletions": 0,
+        "ai_input_tokens": 0,
+        "ai_cached_input_tokens": 0,
+        "ai_output_tokens": 0,
+        "ai_prompt_events_total": 0,
+        "ai_model_total_cost": 0
+      },
+      "categories": [],
+      "languages": [],
+      "editors": []
+    },
+    {
+      "range": {
+        "date": "2026-12-06"
       },
       "grand_total": {
         "total_seconds": 0.0,
