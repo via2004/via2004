@@ -1,68 +1,8 @@
 {
-  "start": "2026-12-03",
-  "end": "2026-12-09",
-  "fetched_at": "2026-12-09 23:10:46 CST",
+  "start": "2026-12-06",
+  "end": "2026-12-12",
+  "fetched_at": "2026-12-12 16:48:09 CST",
   "rows": [
-    {
-      "range": {
-        "date": "2026-12-03"
-      },
-      "grand_total": {
-        "total_seconds": 0.0,
-        "ai_additions": 0,
-        "ai_deletions": 0,
-        "human_additions": 0,
-        "human_deletions": 0,
-        "ai_input_tokens": 0,
-        "ai_cached_input_tokens": 0,
-        "ai_output_tokens": 0,
-        "ai_prompt_events_total": 0,
-        "ai_model_total_cost": 0
-      },
-      "categories": [],
-      "languages": [],
-      "editors": []
-    },
-    {
-      "range": {
-        "date": "2026-12-04"
-      },
-      "grand_total": {
-        "total_seconds": 0.0,
-        "ai_additions": 0,
-        "ai_deletions": 0,
-        "human_additions": 0,
-        "human_deletions": 0,
-        "ai_input_tokens": 0,
-        "ai_cached_input_tokens": 0,
-        "ai_output_tokens": 0,
-        "ai_prompt_events_total": 0,
-        "ai_model_total_cost": 0
-      },
-      "categories": [],
-      "languages": [],
-      "editors": []
-    },
-    {
-      "range": {
-        "date": "2026-12-05"
-      },
-      "grand_total": {
-        "total_seconds": 0.0,
-        "ai_additions": 0,
-        "ai_deletions": 0,
-        "human_additions": 0,
-        "human_deletions": 0,
-        "ai_input_tokens": 0,
-        "ai_cached_input_tokens": 0,
-        "ai_output_tokens": 0,
-        "ai_prompt_events_total": 0,
-        "ai_model_total_cost": 0
-      },
-      "categories": [],
-      "languages": [],
-      "editors": []
-    },
     {
       "range": {
         "date": "2026-12-06"
@@ -126,6 +66,124 @@
     {
       "range": {
         "date": "2026-12-09"
+      },
+      "grand_total": {
+        "total_seconds": 659.583,
+        "ai_additions": 21,
+        "ai_deletions": 0,
+        "human_additions": 0,
+        "human_deletions": 0,
+        "ai_input_tokens": 50758,
+        "ai_cached_input_tokens": 274688,
+        "ai_output_tokens": 3390,
+        "ai_prompt_events_total": 3,
+        "ai_model_total_cost": 0.651538
+      },
+      "categories": [
+        {
+          "name": "AI Coding",
+          "total_seconds": 657.712
+        },
+        {
+          "name": "Coding",
+          "total_seconds": 1.871
+        }
+      ],
+      "languages": [
+        {
+          "name": "Python",
+          "total_seconds": 463.711
+        },
+        {
+          "name": "TypeScript",
+          "total_seconds": 167.088
+        },
+        {
+          "name": "Other",
+          "total_seconds": 28.784
+        }
+      ],
+      "editors": [
+        {
+          "name": "Cursor",
+          "total_seconds": 593.551
+        },
+        {
+          "name": "Codex Vscode",
+          "total_seconds": 49.168
+        },
+        {
+          "name": "Codex CLI",
+          "total_seconds": 16.864
+        }
+      ]
+    },
+    {
+      "range": {
+        "date": "2026-12-10"
+      },
+      "grand_total": {
+        "total_seconds": 3450.06,
+        "ai_additions": 0,
+        "ai_deletions": 0,
+        "human_additions": 0,
+        "human_deletions": 0,
+        "ai_input_tokens": 22403,
+        "ai_cached_input_tokens": 1458816,
+        "ai_output_tokens": 5556,
+        "ai_prompt_events_total": 15,
+        "ai_model_total_cost": 0.984991
+      },
+      "categories": [
+        {
+          "name": "AI Coding",
+          "total_seconds": 3450.06
+        }
+      ],
+      "languages": [
+        {
+          "name": "Other",
+          "total_seconds": 3289.296
+        },
+        {
+          "name": "Python",
+          "total_seconds": 160.764
+        }
+      ],
+      "editors": [
+        {
+          "name": "Codex Vscode",
+          "total_seconds": 3376.669
+        },
+        {
+          "name": "Cursor",
+          "total_seconds": 73.391
+        }
+      ]
+    },
+    {
+      "range": {
+        "date": "2026-12-11"
+      },
+      "grand_total": {
+        "total_seconds": 0.0,
+        "ai_additions": 0,
+        "ai_deletions": 0,
+        "human_additions": 0,
+        "human_deletions": 0,
+        "ai_input_tokens": 0,
+        "ai_cached_input_tokens": 0,
+        "ai_output_tokens": 0,
+        "ai_prompt_events_total": 0,
+        "ai_model_total_cost": 0
+      },
+      "categories": [],
+      "languages": [],
+      "editors": []
+    },
+    {
+      "range": {
+        "date": "2026-12-12"
       },
       "grand_total": {
         "total_seconds": 0.0,

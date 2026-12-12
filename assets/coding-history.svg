@@ -35,6 +35,7 @@
 <path d="M 801.89,274 V 230.19 Q 801.89,227.19 804.89,227.19 H 833.11 Q 836.11,227.19 836.11,230.19 V 274 Z" fill="#82909e"><title>2026-11：25.7 小时</title></path>
 <text x="819.00" y="217.19" fill="#8b97a3" text-anchor="middle" font-size="12">25.7</text>
 <text x="819.00" y="301" fill="#8b97a3" text-anchor="middle" font-size="12">11月</text>
-<text x="919.67" y="264.00" fill="#d5dde5" text-anchor="middle" font-size="12">0.0</text>
+<path d="M 902.55,274 V 273.10 Q 902.55,272.20 903.45,272.20 H 935.88 Q 936.78,272.20 936.78,273.10 V 274 Z" fill="#d5dde5"><title>2026-12：1.0 小时</title></path>
+<text x="919.67" y="262.20" fill="#d5dde5" text-anchor="middle" font-size="12">1.0</text>
 <text x="919.67" y="301" fill="#d5dde5" text-anchor="middle" font-size="12">12月</text>
 </g></svg>
