@@ -754,16 +754,55 @@
     "ai_seconds": 5203.914
   },
   "2026-12-13": {
-    "total_seconds": 77.683,
+    "total_seconds": 12425.816,
     "ai_additions": 0,
     "ai_deletions": 0,
     "human_additions": 0,
     "human_deletions": 0,
-    "ai_input_tokens": 2685,
-    "ai_cached_input_tokens": 50304,
-    "ai_output_tokens": 360,
-    "ai_prompt_events_total": 1,
-    "ai_model_total_cost": 0.095154,
-    "ai_seconds": 77.683
+    "ai_input_tokens": 367924,
+    "ai_cached_input_tokens": 25633280,
+    "ai_output_tokens": 51992,
+    "ai_prompt_events_total": 41,
+    "ai_model_total_cost": 16.318974,
+    "ai_seconds": 12275.62
+  },
+  "2026-12-14": {
+    "total_seconds": 0.0,
+    "ai_additions": 0,
+    "ai_deletions": 0,
+    "human_additions": 0,
+    "human_deletions": 0,
+    "ai_input_tokens": 0,
+    "ai_cached_input_tokens": 0,
+    "ai_output_tokens": 0,
+    "ai_prompt_events_total": 0,
+    "ai_model_total_cost": 0,
+    "ai_seconds": 0
+  },
+  "2026-12-15": {
+    "total_seconds": 0.0,
+    "ai_additions": 0,
+    "ai_deletions": 0,
+    "human_additions": 0,
+    "human_deletions": 0,
+    "ai_input_tokens": 0,
+    "ai_cached_input_tokens": 0,
+    "ai_output_tokens": 0,
+    "ai_prompt_events_total": 0,
+    "ai_model_total_cost": 0,
+    "ai_seconds": 0
+  },
+  "2026-12-16": {
+    "total_seconds": 834.929,
+    "ai_additions": 0,
+    "ai_deletions": 0,
+    "human_additions": 0,
+    "human_deletions": 0,
+    "ai_input_tokens": 502565,
+    "ai_cached_input_tokens": 34343083,
+    "ai_output_tokens": 29537,
+    "ai_prompt_events_total": 2,
+    "ai_model_total_cost": 18.939235,
+    "ai_seconds": 834.929
   }
 }
