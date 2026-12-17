@@ -804,5 +804,31 @@
     "ai_prompt_events_total": 2,
     "ai_model_total_cost": 18.939235,
     "ai_seconds": 834.929
+  },
+  "2026-12-17": {
+    "total_seconds": 0.0,
+    "ai_additions": 0,
+    "ai_deletions": 0,
+    "human_additions": 0,
+    "human_deletions": 0,
+    "ai_input_tokens": 0,
+    "ai_cached_input_tokens": 0,
+    "ai_output_tokens": 0,
+    "ai_prompt_events_total": 0,
+    "ai_model_total_cost": 0,
+    "ai_seconds": 0
+  },
+  "2026-12-18": {
+    "total_seconds": 0.0,
+    "ai_additions": 0,
+    "ai_deletions": 0,
+    "human_additions": 0,
+    "human_deletions": 0,
+    "ai_input_tokens": 0,
+    "ai_cached_input_tokens": 0,
+    "ai_output_tokens": 0,
+    "ai_prompt_events_total": 0,
+    "ai_model_total_cost": 0,
+    "ai_seconds": 0
   }
 }

@@ -1,71 +1,8 @@
 {
-  "start": "2026-12-10",
-  "end": "2026-12-16",
-  "fetched_at": "2026-12-16 22:38:39 CST",
+  "start": "2026-12-12",
+  "end": "2026-12-18",
+  "fetched_at": "2026-12-18 00:40:10 CST",
   "rows": [
-    {
-      "range": {
-        "date": "2026-12-10"
-      },
-      "grand_total": {
-        "total_seconds": 3468.76,
-        "ai_additions": 0,
-        "ai_deletions": 0,
-        "human_additions": 0,
-        "human_deletions": 0,
-        "ai_input_tokens": 107715,
-        "ai_cached_input_tokens": 1543552,
-        "ai_output_tokens": 6159,
-        "ai_prompt_events_total": 15,
-        "ai_model_total_cost": 1.725501
-      },
-      "categories": [
-        {
-          "name": "AI Coding",
-          "total_seconds": 3468.76
-        }
-      ],
-      "languages": [
-        {
-          "name": "Other",
-          "total_seconds": 3307.996
-        },
-        {
-          "name": "Python",
-          "total_seconds": 160.764
-        }
-      ],
-      "editors": [
-        {
-          "name": "Codex Vscode",
-          "total_seconds": 3382.346
-        },
-        {
-          "name": "Cursor",
-          "total_seconds": 86.414
-        }
-      ]
-    },
-    {
-      "range": {
-        "date": "2026-12-11"
-      },
-      "grand_total": {
-        "total_seconds": 0.0,
-        "ai_additions": 0,
-        "ai_deletions": 0,
-        "human_additions": 0,
-        "human_deletions": 0,
-        "ai_input_tokens": 0,
-        "ai_cached_input_tokens": 0,
-        "ai_output_tokens": 0,
-        "ai_prompt_events_total": 0,
-        "ai_model_total_cost": 0
-      },
-      "categories": [],
-      "languages": [],
-      "editors": []
-    },
     {
       "range": {
         "date": "2026-12-12"
@@ -274,6 +211,46 @@
           "total_seconds": 834.929
         }
       ]
+    },
+    {
+      "range": {
+        "date": "2026-12-17"
+      },
+      "grand_total": {
+        "total_seconds": 0.0,
+        "ai_additions": 0,
+        "ai_deletions": 0,
+        "human_additions": 0,
+        "human_deletions": 0,
+        "ai_input_tokens": 0,
+        "ai_cached_input_tokens": 0,
+        "ai_output_tokens": 0,
+        "ai_prompt_events_total": 0,
+        "ai_model_total_cost": 0
+      },
+      "categories": [],
+      "languages": [],
+      "editors": []
+    },
+    {
+      "range": {
+        "date": "2026-12-18"
+      },
+      "grand_total": {
+        "total_seconds": 0.0,
+        "ai_additions": 0,
+        "ai_deletions": 0,
+        "human_additions": 0,
+        "human_deletions": 0,
+        "ai_input_tokens": 0,
+        "ai_cached_input_tokens": 0,
+        "ai_output_tokens": 0,
+        "ai_prompt_events_total": 0,
+        "ai_model_total_cost": 0
+      },
+      "categories": [],
+      "languages": [],
+      "editors": []
     }
   ]
 }
