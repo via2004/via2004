@@ -1,59 +1,8 @@
 {
-  "start": "2026-12-13",
-  "end": "2026-12-19",
-  "fetched_at": "2026-12-19 18:11:50 CST",
+  "start": "2026-12-14",
+  "end": "2026-12-20",
+  "fetched_at": "2026-12-20 18:10:15 CST",
   "rows": [
-    {
-      "range": {
-        "date": "2026-12-13"
-      },
-      "grand_total": {
-        "total_seconds": 12425.816,
-        "ai_additions": 0,
-        "ai_deletions": 0,
-        "human_additions": 0,
-        "human_deletions": 0,
-        "ai_input_tokens": 367924,
-        "ai_cached_input_tokens": 25633280,
-        "ai_output_tokens": 51992,
-        "ai_prompt_events_total": 41,
-        "ai_model_total_cost": 16.318974
-      },
-      "categories": [
-        {
-          "name": "AI Coding",
-          "total_seconds": 12275.62
-        },
-        {
-          "name": "Coding",
-          "total_seconds": 150.196
-        }
-      ],
-      "languages": [
-        {
-          "name": "Other",
-          "total_seconds": 8860.249
-        },
-        {
-          "name": "Python",
-          "total_seconds": 3565.567
-        }
-      ],
-      "editors": [
-        {
-          "name": "Codex Vscode",
-          "total_seconds": 11174.586
-        },
-        {
-          "name": "Cursor",
-          "total_seconds": 1057.439
-        },
-        {
-          "name": "Codex CLI",
-          "total_seconds": 193.791
-        }
-      ]
-    },
     {
       "range": {
         "date": "2026-12-14"
@@ -187,6 +136,26 @@
     {
       "range": {
         "date": "2026-12-19"
+      },
+      "grand_total": {
+        "total_seconds": 0.0,
+        "ai_additions": 0,
+        "ai_deletions": 0,
+        "human_additions": 0,
+        "human_deletions": 0,
+        "ai_input_tokens": 0,
+        "ai_cached_input_tokens": 0,
+        "ai_output_tokens": 0,
+        "ai_prompt_events_total": 0,
+        "ai_model_total_cost": 0
+      },
+      "categories": [],
+      "languages": [],
+      "editors": []
+    },
+    {
+      "range": {
+        "date": "2026-12-20"
       },
       "grand_total": {
         "total_seconds": 0.0,
