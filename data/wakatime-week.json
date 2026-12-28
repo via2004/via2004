@@ -1,48 +1,8 @@
 {
-  "start": "2026-12-20",
-  "end": "2026-12-26",
-  "fetched_at": "2026-12-26 00:14:47 CST",
+  "start": "2026-12-22",
+  "end": "2026-12-28",
+  "fetched_at": "2026-12-28 08:00:38 CST",
   "rows": [
-    {
-      "range": {
-        "date": "2026-12-20"
-      },
-      "grand_total": {
-        "total_seconds": 0.0,
-        "ai_additions": 0,
-        "ai_deletions": 0,
-        "human_additions": 0,
-        "human_deletions": 0,
-        "ai_input_tokens": 0,
-        "ai_cached_input_tokens": 0,
-        "ai_output_tokens": 0,
-        "ai_prompt_events_total": 0,
-        "ai_model_total_cost": 0
-      },
-      "categories": [],
-      "languages": [],
-      "editors": []
-    },
-    {
-      "range": {
-        "date": "2026-12-21"
-      },
-      "grand_total": {
-        "total_seconds": 0.0,
-        "ai_additions": 0,
-        "ai_deletions": 0,
-        "human_additions": 0,
-        "human_deletions": 0,
-        "ai_input_tokens": 0,
-        "ai_cached_input_tokens": 0,
-        "ai_output_tokens": 0,
-        "ai_prompt_events_total": 0,
-        "ai_model_total_cost": 0
-      },
-      "categories": [],
-      "languages": [],
-      "editors": []
-    },
     {
       "range": {
         "date": "2026-12-22"
@@ -146,7 +106,7 @@
         "date": "2026-12-25"
       },
       "grand_total": {
-        "total_seconds": 644.585,
+        "total_seconds": 682.679,
         "ai_additions": 0,
         "ai_deletions": 0,
         "human_additions": 0,
@@ -160,19 +120,19 @@
       "categories": [
         {
           "name": "AI Coding",
-          "total_seconds": 644.585
+          "total_seconds": 682.679
         }
       ],
       "languages": [
         {
           "name": "Other",
-          "total_seconds": 644.585
+          "total_seconds": 682.679
         }
       ],
       "editors": [
         {
           "name": "Codex Vscode",
-          "total_seconds": 586.985
+          "total_seconds": 625.079
         },
         {
           "name": "Codex CLI",
@@ -185,20 +145,149 @@
         "date": "2026-12-26"
       },
       "grand_total": {
-        "total_seconds": 0.0,
-        "ai_additions": 0,
+        "total_seconds": 5722.368,
+        "ai_additions": 6,
+        "ai_deletions": 0,
+        "human_additions": 3,
+        "human_deletions": 4,
+        "ai_input_tokens": 449541,
+        "ai_cached_input_tokens": 30813870,
+        "ai_output_tokens": 68458,
+        "ai_prompt_events_total": 21,
+        "ai_model_total_cost": 18.660196
+      },
+      "categories": [
+        {
+          "name": "AI Coding",
+          "total_seconds": 4501.917
+        },
+        {
+          "name": "Coding",
+          "total_seconds": 1220.451
+        }
+      ],
+      "languages": [
+        {
+          "name": "Other",
+          "total_seconds": 4387.398
+        },
+        {
+          "name": "Go",
+          "total_seconds": 1289.933
+        },
+        {
+          "name": "Markdown",
+          "total_seconds": 45.037
+        }
+      ],
+      "editors": [
+        {
+          "name": "Codex Vscode",
+          "total_seconds": 4189.184
+        },
+        {
+          "name": "Cursor",
+          "total_seconds": 1513.86
+        },
+        {
+          "name": "Codex CLI",
+          "total_seconds": 19.324
+        }
+      ]
+    },
+    {
+      "range": {
+        "date": "2026-12-27"
+      },
+      "grand_total": {
+        "total_seconds": 13123.479,
+        "ai_additions": 62,
+        "ai_deletions": 0,
+        "human_additions": 21,
+        "human_deletions": 25,
+        "ai_input_tokens": 2928247,
+        "ai_cached_input_tokens": 173315866,
+        "ai_output_tokens": 234094,
+        "ai_prompt_events_total": 50,
+        "ai_model_total_cost": 102.116075
+      },
+      "categories": [
+        {
+          "name": "AI Coding",
+          "total_seconds": 11253.848
+        },
+        {
+          "name": "Writing Docs",
+          "total_seconds": 1869.631
+        }
+      ],
+      "languages": [
+        {
+          "name": "Other",
+          "total_seconds": 10247.089
+        },
+        {
+          "name": "Markdown",
+          "total_seconds": 2876.39
+        }
+      ],
+      "editors": [
+        {
+          "name": "Codex Vscode",
+          "total_seconds": 10452.291
+        },
+        {
+          "name": "Cursor",
+          "total_seconds": 2550.054
+        },
+        {
+          "name": "Codex CLI",
+          "total_seconds": 121.134
+        }
+      ]
+    },
+    {
+      "range": {
+        "date": "2026-12-28"
+      },
+      "grand_total": {
+        "total_seconds": 3955.264,
+        "ai_additions": 29,
         "ai_deletions": 0,
         "human_additions": 0,
         "human_deletions": 0,
-        "ai_input_tokens": 0,
-        "ai_cached_input_tokens": 0,
-        "ai_output_tokens": 0,
-        "ai_prompt_events_total": 0,
-        "ai_model_total_cost": 0
+        "ai_input_tokens": 938855,
+        "ai_cached_input_tokens": 309333226,
+        "ai_output_tokens": 206283,
+        "ai_prompt_events_total": 5,
+        "ai_model_total_cost": 139.495436
       },
-      "categories": [],
-      "languages": [],
-      "editors": []
+      "categories": [
+        {
+          "name": "AI Coding",
+          "total_seconds": 3955.264
+        }
+      ],
+      "languages": [
+        {
+          "name": "Other",
+          "total_seconds": 2361.334
+        },
+        {
+          "name": "Markdown",
+          "total_seconds": 1593.93
+        }
+      ],
+      "editors": [
+        {
+          "name": "Codex Vscode",
+          "total_seconds": 3950.704
+        },
+        {
+          "name": "Codex CLI",
+          "total_seconds": 4.56
+        }
+      ]
     }
   ]
 }
