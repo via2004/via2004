@@ -3,7 +3,7 @@
   "timezone": "Asia/Shanghai",
   "method": "Local Codex activity estimate: merge every log fragment by session ID; deduplicate timestamps; connect adjacent activity within 15 minutes; union overlapping sessions. Excludes internal subagents. Not a precise work-time measurement.",
   "source_files": 228,
-  "unique_sessions": 183,
+  "unique_sessions": 186,
   "unreadable_records": 0,
   "days": {
     "2026-04-04": {
@@ -1027,12 +1027,22 @@
       "sessions": 6
     },
     "2026-12-28": {
-      "estimated_ai_seconds": 5506,
-      "activity_events": 2431,
-      "sessions": 3
+      "estimated_ai_seconds": 14119,
+      "activity_events": 6560,
+      "sessions": 4
+    },
+    "2026-12-29": {
+      "estimated_ai_seconds": 10416,
+      "activity_events": 4074,
+      "sessions": 4
+    },
+    "2026-12-30": {
+      "estimated_ai_seconds": 1650,
+      "activity_events": 908,
+      "sessions": 1
     }
   },
   "coverage_start": "2026-04-04",
-  "coverage_end": "2026-12-28",
-  "last_event_at": "2026-12-27T17:31:46.181000+00:00"
+  "coverage_end": "2026-12-30",
+  "last_event_at": "2026-12-29T17:10:29.306000+00:00"
 }
