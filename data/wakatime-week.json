@@ -1,28 +1,8 @@
 {
-  "start": "2026-12-24",
-  "end": "2026-12-30",
-  "fetched_at": "2026-12-30 15:26:23 CST",
+  "start": "2026-12-25",
+  "end": "2026-12-31",
+  "fetched_at": "2026-12-31 10:29:34 CST",
   "rows": [
-    {
-      "range": {
-        "date": "2026-12-24"
-      },
-      "grand_total": {
-        "total_seconds": 0.0,
-        "ai_additions": 0,
-        "ai_deletions": 0,
-        "human_additions": 0,
-        "human_deletions": 0,
-        "ai_input_tokens": 0,
-        "ai_cached_input_tokens": 0,
-        "ai_output_tokens": 0,
-        "ai_prompt_events_total": 0,
-        "ai_model_total_cost": 0
-      },
-      "categories": [],
-      "languages": [],
-      "editors": []
-    },
     {
       "range": {
         "date": "2026-12-25"
@@ -287,35 +267,55 @@
         "date": "2026-12-30"
       },
       "grand_total": {
-        "total_seconds": 657.085,
+        "total_seconds": 2484.747,
         "ai_additions": 0,
         "ai_deletions": 0,
         "human_additions": 0,
         "human_deletions": 0,
-        "ai_input_tokens": 198584,
-        "ai_cached_input_tokens": 39895631,
-        "ai_output_tokens": 49803,
+        "ai_input_tokens": 587890,
+        "ai_cached_input_tokens": 154960316,
+        "ai_output_tokens": 139437,
         "ai_prompt_events_total": 0,
-        "ai_model_total_cost": 19.53904
+        "ai_model_total_cost": 72.264718
       },
       "categories": [
         {
           "name": "AI Coding",
-          "total_seconds": 657.085
+          "total_seconds": 2484.747
         }
       ],
       "languages": [
         {
           "name": "Other",
-          "total_seconds": 657.085
+          "total_seconds": 2484.747
         }
       ],
       "editors": [
         {
           "name": "Codex Vscode",
-          "total_seconds": 657.085
+          "total_seconds": 2484.747
         }
       ]
+    },
+    {
+      "range": {
+        "date": "2026-12-31"
+      },
+      "grand_total": {
+        "total_seconds": 0.0,
+        "ai_additions": 0,
+        "ai_deletions": 0,
+        "human_additions": 0,
+        "human_deletions": 0,
+        "ai_input_tokens": 0,
+        "ai_cached_input_tokens": 0,
+        "ai_output_tokens": 0,
+        "ai_prompt_events_total": 0,
+        "ai_model_total_cost": 0
+      },
+      "categories": [],
+      "languages": [],
+      "editors": []
     }
   ]
 }
