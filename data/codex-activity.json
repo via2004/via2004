@@ -1037,12 +1037,12 @@
       "sessions": 4
     },
     "2026-12-30": {
-      "estimated_ai_seconds": 1650,
-      "activity_events": 908,
+      "estimated_ai_seconds": 6023,
+      "activity_events": 2562,
       "sessions": 1
     }
   },
   "coverage_start": "2026-04-04",
-  "coverage_end": "2026-12-30",
-  "last_event_at": "2026-12-29T17:10:29.306000+00:00"
+  "coverage_end": "2026-12-31",
+  "last_event_at": "2026-12-30T10:46:07.092000+00:00"
 }
